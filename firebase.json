@@ -1,6 +1,7 @@
 {
   "hosting": {
     "site": "pico8-eb4c6",
-    "public": "public"
+    "public": "public",
+    "trailingSlash": false
   }
 }
