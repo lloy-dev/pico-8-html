@@ -12,21 +12,57 @@
   <tr>
     <td align="center">
       <img src="./docs/images/dragon_hop_preview.gif" width="100%"/><br>
-      <sub><em>Dragon Hop</em></sub>
+      <p>
+        <b>Dragon Hop</b>
+      <p>
+      <p>
+        <sub>
+          <a href="https://gitlab.com/lloydev-games/dragon-hop">Source Code</a>
+          |
+          <a href="https://pico8.lloy.dev">Play Game</a>
+        </sub>
+      </p>
     </td>
     <td align="center">
       <img src="./docs/images/lander_preview.gif" width="100%"/><br>
-      <sub><em>Lander</em></sub>
+      <p>
+        <b>Lander</b>
+      <p>
+      <p>
+        <sub>
+          <a href="https://gitlab.com/lloydev-games/lander">Source Code</a>
+          |
+          <a href="https://pico8.lloy.dev">Play Game</a>
+        </sub>
+      </p>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="./docs/images/simple_snakes_preview.gif" width="100%"/><br>
-      <sub><em>Simple Snakes</em></sub>
+      <p>
+        <b>Simple Snakes</b>
+      <p>
+      <p>
+        <sub>
+          <a href="https://codeberg.org/lloydev/simple-snakes">Source Code</a>
+          |
+          <a href="https://pico8.lloy.dev">Play Game</a>
+        </sub>
+      </p>
     </td>
     <td align="center">
       <img src="./docs/images/the_dragon_and_the_exceed_preview.gif" width="100%"/><br>
-      <sub><em>The Dragon & The Exceed</em></sub>
+      <p>
+        <b>The Dragon And The Exceed</b>
+      <p>
+      <p>
+        <sub>
+          <a href="https://codeberg.org/lloydev/the-dragon-and-the-exceed">Source Code</a>
+          |
+          <a href="https://pico8.lloy.dev">Play Game</a>
+        </sub>
+      </p>
     </td>
   </tr>
 </table>
