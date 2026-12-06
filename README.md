@@ -19,7 +19,7 @@
         <sub>
           <a href="https://gitlab.com/lloydev-games/dragon-hop">Source Code</a>
           |
-          <a href="https://pico8.lloy.dev">Play Game</a>
+          <a href="https://pico8.lloy.dev?game=dragon_hop">Play Game</a>
         </sub>
       </p>
     </td>
@@ -32,7 +32,7 @@
         <sub>
           <a href="https://gitlab.com/lloydev-games/lander">Source Code</a>
           |
-          <a href="https://pico8.lloy.dev">Play Game</a>
+          <a href="https://pico8.lloy.dev?game=lander">Play Game</a>
         </sub>
       </p>
     </td>
@@ -47,7 +47,7 @@
         <sub>
           <a href="https://codeberg.org/lloydev/simple-snakes">Source Code</a>
           |
-          <a href="https://pico8.lloy.dev">Play Game</a>
+          <a href="https://pico8.lloy.dev?game=simple_snakes">Play Game</a>
         </sub>
       </p>
     </td>
@@ -60,7 +60,7 @@
         <sub>
           <a href="https://codeberg.org/lloydev/the-dragon-and-the-exceed">Source Code</a>
           |
-          <a href="https://pico8.lloy.dev">Play Game</a>
+          <a href="https://pico8.lloy.dev?game=the_dragon_and_the_exceed">Play Game</a>
         </sub>
       </p>
     </td>
